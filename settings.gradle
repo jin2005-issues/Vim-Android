@@ -1,0 +1,2 @@
+rootProject.name = 'VimAndroid'
+include ':app'

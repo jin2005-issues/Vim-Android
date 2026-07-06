@@ -1,0 +1,24 @@
+# Build outputs
+*.apk
+*.aab
+*.ap_
+build/
+.gradle/
+app/build/
+*.iml
+
+# IDE
+.idea/
+.project
+.classpath
+.settings/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config
+local.properties
+
+# Large files
+*.zip

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1E1E1E">
+
+    <ScrollView
+        android:id="@+id/scrollView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+        
+        <EditText
+            android:id="@+id/terminal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="500dp"
+            android:padding="8dp"
+            android:textColor="#CCCCCC"
+            android:textColorHint="#666666"
+            android:textSize="14sp"
+            android:fontFamily="monospace"
+            android:gravity="top|start"
+            android:inputType="none"
+            android:importantForAutofill="no"
+            android:background="@android:color/transparent"
+            android:scrollbars="vertical"
+            android:overScrollMode="always" />
+            
+    </ScrollView>
+
+</LinearLayout>
